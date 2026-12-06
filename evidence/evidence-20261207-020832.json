@@ -1,0 +1,65 @@
+{
+  "generated_at_ist": "2026-12-07 02:08:29 IST",
+  "mode": "keyless",
+  "base_url": "https://pro-api.coinmarketcap.com/public-api",
+  "endpoints_used": [
+    "/v1/global-metrics/quotes/latest",
+    "/v3/cryptocurrency/listings/latest",
+    "/v3/cryptocurrency/quotes/latest",
+    "/v1/cryptocurrency/map"
+  ],
+  "calls": [
+    {
+      "endpoint": "/v1/global-metrics/quotes/latest",
+      "request_url": "https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T20:38:31.211Z",
+      "sample": {
+        "btc_dominance_pct": 54.881691390585,
+        "total_market_cap_usd": 1716570494438.899,
+        "mcap_24h_change_pct": 7.0475982,
+        "regime_verdict": "Neutral"
+      }
+    },
+    {
+      "endpoint": "/v3/cryptocurrency/listings/latest",
+      "request_url": "https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest?limit=250&convert=USD",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T20:38:31.727Z",
+      "sample": {
+        "assets_returned": 250,
+        "rank_1_symbol": "BTC",
+        "rank_1_price_usd": 46756.47772439405
+      }
+    },
+    {
+      "endpoint": "/v3/cryptocurrency/quotes/latest",
+      "request_url": "https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest?symbol=BTC%2CETH&convert=USD",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T20:38:32.599Z",
+      "sample": {
+        "symbols_requested": [
+          "BTC",
+          "ETH"
+        ],
+        "btc_price_usd": 46756.47772439405
+      }
+    },
+    {
+      "endpoint": "/v1/cryptocurrency/map",
+      "request_url": "https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map?limit=5",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T20:38:33.382Z",
+      "sample": {
+        "first_symbol": "BTC",
+        "first_id": 1
+      }
+    }
+  ],
+  "total_credit_count": 4,
+  "note": "Real live calls. No API key is stored in this file."
+}

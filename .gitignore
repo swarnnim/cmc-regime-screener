@@ -1,0 +1,15 @@
+# Secrets — never commit keys
+.env
+*.env
+*api_key*
+*secret*
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime state
+snapshot.json
+
+# Evidence: keep the dated summaries, ignore bulky raw dumps if added later
+evidence/raw/

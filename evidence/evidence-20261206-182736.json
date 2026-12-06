@@ -1,0 +1,61 @@
+{
+  "generated_at_ist": "2026-12-06 18:27:33 IST",
+  "mode": "keyless",
+  "base_url": "https://pro-api.coinmarketcap.com/public-api",
+  "endpoints_used": [
+    "/v1/global-metrics/quotes/latest",
+    "/v3/cryptocurrency/listings/latest",
+    "/v3/cryptocurrency/quotes/latest",
+    "/v1/cryptocurrency/map"
+  ],
+  "calls": [
+    {
+      "endpoint": "/v1/global-metrics/quotes/latest",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T12:57:34.970Z",
+      "sample": {
+        "btc_dominance_pct": 54.921742113234,
+        "total_market_cap_usd": 1709860063090.4712,
+        "mcap_24h_change_pct": 10.21014215,
+        "regime_verdict": "Neutral"
+      }
+    },
+    {
+      "endpoint": "/v3/cryptocurrency/listings/latest",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T12:57:35.747Z",
+      "sample": {
+        "assets_returned": 250,
+        "rank_1_symbol": "BTC",
+        "rank_1_price_usd": 46664.27114919108
+      }
+    },
+    {
+      "endpoint": "/v3/cryptocurrency/quotes/latest",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T12:57:36.731Z",
+      "sample": {
+        "symbols_requested": [
+          "BTC",
+          "ETH"
+        ],
+        "btc_price_usd": 46648.467995501225
+      }
+    },
+    {
+      "endpoint": "/v1/cryptocurrency/map",
+      "http_status": 200,
+      "credit_count": 1,
+      "status_timestamp_utc": "2026-12-06T12:57:37.538Z",
+      "sample": {
+        "first_symbol": "BTC",
+        "first_id": 1
+      }
+    }
+  ],
+  "total_credit_count": 4,
+  "note": "Real live calls. No API key is stored in this file."
+}
