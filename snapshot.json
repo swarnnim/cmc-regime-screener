@@ -1,0 +1,335 @@
+{
+  "captured_at_ist": "2026-12-07 02:19:11 IST",
+  "mode": "keyless",
+  "regime": "Neutral",
+  "confidence": "low",
+  "votes": {
+    "market-cap 24h change": "Risk-On",
+    "BTC dominance 24h change": "Risk-Off",
+    "stablecoin share": "Neutral"
+  },
+  "inputs": {
+    "total_market_cap_usd": 1714049276677.247,
+    "mcap_24h_change_pct": 6.88075553,
+    "btc_dominance_pct": 54.84118353089,
+    "btc_dominance_24h_change_pts": 0.62282121089,
+    "stablecoin_share": 0.15419716219924315,
+    "active_cryptocurrencies": 7764
+  },
+  "gainers": [
+    {
+      "rank": 74,
+      "symbol": "STRK",
+      "name": "Starknet",
+      "price_usd": 0.0631936389830869,
+      "pct_24h": 30.954746511621,
+      "pct_7d": 114.856104032284,
+      "market_cap_usd": 499599225.6238671,
+      "liquidity_ratio": 1.6516493226644084
+    },
+    {
+      "rank": 145,
+      "symbol": "XEC",
+      "name": "eCash",
+      "price_usd": 5.120196663786859e-06,
+      "pct_24h": 23.598533366721,
+      "pct_7d": 0.90902292502,
+      "market_cap_usd": 103024173.02239604,
+      "liquidity_ratio": 0.696133378473499
+    },
+    {
+      "rank": 90,
+      "symbol": "BSV",
+      "name": "Bitcoin SV",
+      "price_usd": 13.81227746589542,
+      "pct_24h": 22.387367771151,
+      "pct_7d": -1.692193322471,
+      "market_cap_usd": 277915885.297206,
+      "liquidity_ratio": 0.1027038031723959
+    },
+    {
+      "rank": 62,
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "price_usd": 0.026094753702944506,
+      "pct_24h": 21.043451414424,
+      "pct_7d": -0.043117591074,
+      "market_cap_usd": 726659177.2991376,
+      "liquidity_ratio": 0.02157668265521281
+    },
+    {
+      "rank": 86,
+      "symbol": "RAY",
+      "name": "Raydium",
+      "price_usd": 1.2490764935087346,
+      "pct_24h": 18.824691421188,
+      "pct_7d": -2.846227538865,
+      "market_cap_usd": 337205057.42891437,
+      "liquidity_ratio": 0.15300975427325597
+    },
+    {
+      "rank": 20,
+      "symbol": "BCH",
+      "name": "Bitcoin Cash",
+      "price_usd": 182.16974274361692,
+      "pct_24h": 17.742109582212,
+      "pct_7d": -15.126036941937,
+      "market_cap_usd": 3666486008.325984,
+      "liquidity_ratio": 0.05050560936945087
+    },
+    {
+      "rank": 40,
+      "symbol": "PEPE",
+      "name": "Pepe",
+      "price_usd": 3.5012744210079758e-06,
+      "pct_24h": 16.881967693532,
+      "pct_7d": -0.019521633758,
+      "market_cap_usd": 1448730522.0757287,
+      "liquidity_ratio": 0.4605016886940461
+    },
+    {
+      "rank": 52,
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "price_usd": 3.4763410658735547,
+      "pct_24h": 16.645714943153,
+      "pct_7d": -11.028374421547,
+      "market_cap_usd": 1044126756.6122884,
+      "liquidity_ratio": 0.07175506229032183
+    },
+    {
+      "rank": 88,
+      "symbol": "APT",
+      "name": "Aptos",
+      "price_usd": 0.3677734174833062,
+      "pct_24h": 16.566538910842,
+      "pct_7d": -3.108360220843,
+      "market_cap_usd": 327336693.1671745,
+      "liquidity_ratio": 0.1981366681077132
+    },
+    {
+      "rank": 79,
+      "symbol": "STX",
+      "name": "Stacks",
+      "price_usd": 0.2104407284546353,
+      "pct_24h": 14.139794873537,
+      "pct_7d": -19.463226475311,
+      "market_cap_usd": 397385861.46676856,
+      "liquidity_ratio": 0.04395296087399788
+    }
+  ],
+  "losers": [
+    {
+      "rank": 96,
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "price_usd": 0.06749389495118883,
+      "pct_24h": -17.346409298644,
+      "pct_7d": -25.832720341183,
+      "market_cap_usd": 253045861.04200897,
+      "liquidity_ratio": 0.07170854235481004
+    },
+    {
+      "rank": 128,
+      "symbol": "O",
+      "name": "o1.exchange",
+      "price_usd": 0.8734030450001968,
+      "pct_24h": -7.370097282863,
+      "pct_7d": 23.362092144382,
+      "market_cap_usd": 139744487.2000315,
+      "liquidity_ratio": 0.2998055998215782
+    },
+    {
+      "rank": 59,
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "price_usd": 1.222784796975661,
+      "pct_24h": -4.299555339372,
+      "pct_7d": -20.797767316004,
+      "market_cap_usd": 776496052.5055153,
+      "liquidity_ratio": 0.030755365657295867
+    },
+    {
+      "rank": 93,
+      "symbol": "KITE",
+      "name": "Kite",
+      "price_usd": 0.09334047969975692,
+      "pct_24h": -3.6680727887,
+      "pct_7d": -30.974326831369,
+      "market_cap_usd": 268547692.0555736,
+      "liquidity_ratio": 0.0733744417678466
+    },
+    {
+      "rank": 89,
+      "symbol": "STABLE",
+      "name": "Stable",
+      "price_usd": 0.015835331619770496,
+      "pct_24h": -3.479348323749,
+      "pct_7d": -33.103060755432,
+      "market_cap_usd": 285035969.15586895,
+      "liquidity_ratio": 0.07963023448629589
+    },
+    {
+      "rank": 130,
+      "symbol": "GOMINING",
+      "name": "Go\u041cining",
+      "price_usd": 0.3378519298103135,
+      "pct_24h": -1.229007070248,
+      "pct_7d": -10.42403586581,
+      "market_cap_usd": 135909845.6976715,
+      "liquidity_ratio": 0.10114221245883048
+    },
+    {
+      "rank": 214,
+      "symbol": "PEARL",
+      "name": "Pearl (pearlresearch.ai)",
+      "price_usd": 1.3983525475196052,
+      "pct_24h": -0.728370373925,
+      "pct_7d": -19.434522006197,
+      "market_cap_usd": 560821803.8239585,
+      "liquidity_ratio": 0.03532031308036049
+    },
+    {
+      "rank": 240,
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "price_usd": 0.8130231803375442,
+      "pct_24h": -0.583222861584,
+      "pct_7d": -3.800399267125,
+      "market_cap_usd": 121953477.0498186,
+      "liquidity_ratio": 0.20603031050305903
+    },
+    {
+      "rank": 224,
+      "symbol": "USX",
+      "name": "Solstice USX",
+      "price_usd": 0.9997740637797348,
+      "pct_24h": 0.001009508642,
+      "pct_7d": -0.002952767466,
+      "market_cap_usd": 187598646.09242985,
+      "liquidity_ratio": 0.10688705139026596
+    },
+    {
+      "rank": 135,
+      "symbol": "AR",
+      "name": "Arweave",
+      "price_usd": 1.8847469669030097,
+      "pct_24h": 0.263879764385,
+      "pct_7d": -14.012899295917,
+      "market_cap_usd": 123738286.16320297,
+      "liquidity_ratio": 0.09270776137172408
+    }
+  ],
+  "momentum": [
+    {
+      "rank": 74,
+      "symbol": "STRK",
+      "name": "Starknet",
+      "price_usd": 0.0631936389830869,
+      "pct_24h": 30.954746511621,
+      "pct_7d": 114.856104032284,
+      "market_cap_usd": 499599225.6238671,
+      "liquidity_ratio": 1.6516493226644084
+    },
+    {
+      "rank": 145,
+      "symbol": "XEC",
+      "name": "eCash",
+      "price_usd": 5.120196663786859e-06,
+      "pct_24h": 23.598533366721,
+      "pct_7d": 0.90902292502,
+      "market_cap_usd": 103024173.02239604,
+      "liquidity_ratio": 0.696133378473499
+    },
+    {
+      "rank": 58,
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "price_usd": 0.1111800731204514,
+      "pct_24h": 12.291077883488,
+      "pct_7d": 0.593110464065,
+      "market_cap_usd": 778001505.4106575,
+      "liquidity_ratio": 0.164145385151639
+    },
+    {
+      "rank": 10,
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "price_usd": 838.0476226073117,
+      "pct_24h": 1.755491469979,
+      "pct_7d": 12.388187979264,
+      "market_cap_usd": 14247087352.844126,
+      "liquidity_ratio": 0.07562835561144858
+    },
+    {
+      "rank": 101,
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "price_usd": 0.7581527999210145,
+      "pct_24h": 1.554027163141,
+      "pct_7d": 6.559634687721,
+      "market_cap_usd": 222795895.27391365,
+      "liquidity_ratio": 1.4922024838439907
+    },
+    {
+      "rank": 44,
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "price_usd": 0.13124192685992603,
+      "pct_24h": 0.941521423358,
+      "pct_7d": 65.138885325942,
+      "market_cap_usd": 1192364343.7312489,
+      "liquidity_ratio": 0.2622981537222327
+    },
+    {
+      "rank": 248,
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "price_usd": 0.05571553307789012,
+      "pct_24h": 0.640559551989,
+      "pct_7d": 117.510964632397,
+      "market_cap_usd": 100287959.54020222,
+      "liquidity_ratio": 0.3367575830492612
+    },
+    {
+      "rank": 36,
+      "symbol": "PAXG",
+      "name": "PAX Gold",
+      "price_usd": 3768.7572086862715,
+      "pct_24h": 0.556633078422,
+      "pct_7d": 2.976762997941,
+      "market_cap_usd": 1685708544.1782432,
+      "liquidity_ratio": 0.060397074809548305
+    },
+    {
+      "rank": 22,
+      "symbol": "XAUt",
+      "name": "Tether Gold",
+      "price_usd": 3764.271709192874,
+      "pct_24h": 0.480751908387,
+      "pct_7d": 2.896555999345,
+      "market_cap_usd": 2821033922.1702876,
+      "liquidity_ratio": 0.04363145781388972
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "BTC",
+      "price_usd": 46668.69284155941,
+      "pct_24h": 8.107041046023,
+      "pct_7d": -22.460780056507
+    },
+    {
+      "symbol": "ETH",
+      "price_usd": 1451.2135963976257,
+      "pct_24h": 10.246633008836,
+      "pct_7d": -12.731786379571
+    },
+    {
+      "symbol": "SOL",
+      "price_usd": 62.08650952544174,
+      "pct_24h": 10.267249915711,
+      "pct_7d": -13.627868795056
+    }
+  ]
+}
